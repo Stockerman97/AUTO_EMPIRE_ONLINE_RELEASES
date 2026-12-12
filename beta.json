@@ -1,11 +1,11 @@
 {
   "CanalId": "beta",
-  "Novedades": "Correccion del GPS laboral, destinos automaticos y ubicacion de empleos",
+  "Novedades": "Correcciones laborales, GPS, controles y eliminacion de esperas artificiales en transporte",
   "Juego": {
-    "Version": "0.3.0.9",
-    "Asset": 872168750,
-    "Sha256": "3aa176f4762c0d142ca680949aa532ff785c98147414df452ae58224f6bd5c6b",
-    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.9/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
+    "Version": "0.3.0.10",
+    "Asset": 872215416,
+    "Sha256": "ffe9b0401a114e97cb1686931eb95a4cbf0af813bd2b703842b5a3dae9ce7fbd",
+    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.10/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
   },
   "Launcher": {
     "Version": "0.3.2",
@@ -14,6 +14,6 @@
     "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.1/AutoEmpireLauncher-BETA-0.3.2-win-x64.zip"
   },
   "Base": null,
-  "Revision": "7a2622d85216ab05fd13eecf23db48d02221417a",
+  "Revision": "4a6b9740f5e01832e560bc4df84667e001f5d5ed",
   "RevisionLauncher": "3360b0e04d112b9a757e20c24160f825f334ebb0"
 }
