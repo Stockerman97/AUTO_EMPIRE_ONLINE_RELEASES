@@ -1,11 +1,11 @@
 {
   "CanalId": "beta",
-  "Novedades": "Optimizacion, diagnostico en vivo y sincronizacion ampliada del mundo",
+  "Novedades": "Progresion economica, empresas, stock y estabilidad",
   "Juego": {
-    "Version": "0.3.0.5",
-    "Asset": 871578990,
-    "Sha256": "43fce5bfd718699d857abb26b4c56066cbc4766611c7b98582eb26367cf17f9b",
-    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.5/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
+    "Version": "0.3.0.6",
+    "Asset": 872016406,
+    "Sha256": "308ac3969067f670f186dc9a710bda90ae7906079d933bfc06e57defc7e42140",
+    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.6/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
   },
   "Launcher": {
     "Version": "0.3.2",
@@ -14,6 +14,6 @@
     "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.1/AutoEmpireLauncher-BETA-0.3.2-win-x64.zip"
   },
   "Base": null,
-  "Revision": "976810550df4ed65afbc774d509d1517a91d2f84",
+  "Revision": "55ec6bda0a9f76f1d34d4961e7f4cbd9b2e27236",
   "RevisionLauncher": "3360b0e04d112b9a757e20c24160f825f334ebb0"
 }
