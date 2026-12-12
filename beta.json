@@ -1,11 +1,11 @@
 {
   "CanalId": "beta",
-  "Novedades": "Balance laboral 2.0: remuneraciones diferenciadas, tiempos de trabajo y progresion economica",
+  "Novedades": "Incorporacion laboral inmediata y correccion del primer turno de trabajo",
   "Juego": {
-    "Version": "0.3.0.7",
-    "Asset": 872066997,
-    "Sha256": "7c276fb23284f6b93d7618293c8132cceac94b24cd6bc3ccbd44ba29ce45fc7d",
-    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.7/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
+    "Version": "0.3.0.8",
+    "Asset": 872125879,
+    "Sha256": "05a4698c7e34ce18c1d0edd99e1270714ce75efbec2746b2d228335737263d5d",
+    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.8/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
   },
   "Launcher": {
     "Version": "0.3.2",
@@ -14,6 +14,6 @@
     "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.1/AutoEmpireLauncher-BETA-0.3.2-win-x64.zip"
   },
   "Base": null,
-  "Revision": "f8afaf3301aa5cdd588fb99ac7511ad28749d0ae",
+  "Revision": "a59d7c1e6ac617008344b33b740156d8ec1cd3f2",
   "RevisionLauncher": "3360b0e04d112b9a757e20c24160f825f334ebb0"
 }
