@@ -1,11 +1,11 @@
 {
   "CanalId": "beta",
-  "Novedades": "Incorporacion laboral inmediata y correccion del primer turno de trabajo",
+  "Novedades": "Correccion del GPS laboral, destinos automaticos y ubicacion de empleos",
   "Juego": {
-    "Version": "0.3.0.8",
-    "Asset": 872125879,
-    "Sha256": "05a4698c7e34ce18c1d0edd99e1270714ce75efbec2746b2d228335737263d5d",
-    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.8/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
+    "Version": "0.3.0.9",
+    "Asset": 872168750,
+    "Sha256": "3aa176f4762c0d142ca680949aa532ff785c98147414df452ae58224f6bd5c6b",
+    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.9/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
   },
   "Launcher": {
     "Version": "0.3.2",
@@ -14,6 +14,6 @@
     "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.1/AutoEmpireLauncher-BETA-0.3.2-win-x64.zip"
   },
   "Base": null,
-  "Revision": "a59d7c1e6ac617008344b33b740156d8ec1cd3f2",
+  "Revision": "7a2622d85216ab05fd13eecf23db48d02221417a",
   "RevisionLauncher": "3360b0e04d112b9a757e20c24160f825f334ebb0"
 }
