@@ -1,0 +1,19 @@
+{
+  "CanalId": "beta",
+  "Novedades": "Primera versión BETA de AUTO EMPIRE ONLINE",
+  "Juego": {
+    "Version": "0.3.0.1",
+    "Asset": 870890018,
+    "Sha256": "891a33f799a69b02cf2d06c93534942536f85c1ea9a3dae8f3e0e6fef59d96a9",
+    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.1/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
+  },
+  "Launcher": {
+    "Version": "0.3.2",
+    "Asset": 870890019,
+    "Sha256": "566290c2e6f6b1de85bbeae44b6cdb524cf46c3c0d9b138a3702a7e6fdfd57e4",
+    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.1/AutoEmpireLauncher-BETA-0.3.2-win-x64.zip"
+  },
+  "Base": null,
+  "Revision": "4a3bca702e7968350c7fbb679f648f3dcc616639",
+  "RevisionLauncher": "3360b0e04d112b9a757e20c24160f825f334ebb0"
+}
