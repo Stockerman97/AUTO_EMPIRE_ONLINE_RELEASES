@@ -1,11 +1,11 @@
 {
   "CanalId": "beta",
-  "Novedades": "Progresion economica, empresas, stock y estabilidad",
+  "Novedades": "Balance laboral 2.0: remuneraciones diferenciadas, tiempos de trabajo y progresion economica",
   "Juego": {
-    "Version": "0.3.0.6",
-    "Asset": 872016406,
-    "Sha256": "308ac3969067f670f186dc9a710bda90ae7906079d933bfc06e57defc7e42140",
-    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.6/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
+    "Version": "0.3.0.7",
+    "Asset": 872066997,
+    "Sha256": "7c276fb23284f6b93d7618293c8132cceac94b24cd6bc3ccbd44ba29ce45fc7d",
+    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.7/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
   },
   "Launcher": {
     "Version": "0.3.2",
@@ -14,6 +14,6 @@
     "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.1/AutoEmpireLauncher-BETA-0.3.2-win-x64.zip"
   },
   "Base": null,
-  "Revision": "55ec6bda0a9f76f1d34d4961e7f4cbd9b2e27236",
+  "Revision": "f8afaf3301aa5cdd588fb99ac7511ad28749d0ae",
   "RevisionLauncher": "3360b0e04d112b9a757e20c24160f825f334ebb0"
 }
