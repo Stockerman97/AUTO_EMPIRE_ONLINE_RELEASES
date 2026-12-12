@@ -1,11 +1,11 @@
 {
   "CanalId": "beta",
-  "Novedades": "Integracion individual y multijugador desde la misma partida",
+  "Novedades": "Caja compartida, sincronizacion visual de vehiculos y servicios contextuales",
   "Juego": {
-    "Version": "0.3.0.3",
-    "Asset": 871433376,
-    "Sha256": "a4c449a2296348524bde1eb23881fed6e3cdb714830e26c936a5f9a2ce186a0f",
-    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.3/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
+    "Version": "0.3.0.4",
+    "Asset": 871519162,
+    "Sha256": "a7c337b7e8defaff71ccf34f1861d0d739a4e679bcfc58565fd709232bb9764b",
+    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.4/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
   },
   "Launcher": {
     "Version": "0.3.2",
@@ -14,6 +14,6 @@
     "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.1/AutoEmpireLauncher-BETA-0.3.2-win-x64.zip"
   },
   "Base": null,
-  "Revision": "6e9d0bf7c8ac75a5b2117d4c6e15c905d8bf90a0",
+  "Revision": "28b207f0726d692323e6a4c64d24a4d433758bc6",
   "RevisionLauncher": "3360b0e04d112b9a757e20c24160f825f334ebb0"
 }
