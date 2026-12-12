@@ -1,11 +1,11 @@
 {
   "CanalId": "beta",
-  "Novedades": "Primera versión BETA de AUTO EMPIRE ONLINE",
+  "Novedades": "Mapa regional multijugador e invitaciones temporales",
   "Juego": {
-    "Version": "0.3.0.1",
-    "Asset": 870890018,
-    "Sha256": "891a33f799a69b02cf2d06c93534942536f85c1ea9a3dae8f3e0e6fef59d96a9",
-    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.1/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
+    "Version": "0.3.0.2",
+    "Asset": 871274979,
+    "Sha256": "591fbfddb1bceefd90a2c6cb7bc04e92f33a2b80af2b3f7e0d32a9eec0595334",
+    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.2/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
   },
   "Launcher": {
     "Version": "0.3.2",
@@ -14,6 +14,6 @@
     "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.1/AutoEmpireLauncher-BETA-0.3.2-win-x64.zip"
   },
   "Base": null,
-  "Revision": "4a3bca702e7968350c7fbb679f648f3dcc616639",
+  "Revision": "7ade8950f961ad9065611e083a09761297ecb18e",
   "RevisionLauncher": "3360b0e04d112b9a757e20c24160f825f334ebb0"
 }
