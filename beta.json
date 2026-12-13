@@ -1,11 +1,11 @@
 {
   "CanalId": "beta",
-  "Novedades": "Minimapa 2.0, navegacion local, rotacion automatica, zoom dinamico y mejoras visuales del GPS",
+  "Novedades": "Grua laboral 2.0, encargos interurbanos, recogida de vehiculos, nuevas rutas y remuneracion variable",
   "Juego": {
-    "Version": "0.3.0.11",
-    "Asset": 872249460,
-    "Sha256": "d57675ff135e2222a89c90e42f2f44a1b89c1f64190879df4e00284c22f97b59",
-    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.11/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
+    "Version": "0.3.0.12",
+    "Asset": 875614188,
+    "Sha256": "6798ac2f894597a5219555fc0f78c5d4170ed2bbb9c7dc9cee950d2e3b17817e",
+    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.12/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
   },
   "Launcher": {
     "Version": "0.3.2",
@@ -14,6 +14,6 @@
     "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.1/AutoEmpireLauncher-BETA-0.3.2-win-x64.zip"
   },
   "Base": null,
-  "Revision": "7c8755b57ff29474288c103397db9187a9e43889",
+  "Revision": "ea1b0c7a8d7e66547d4191a43fc9bf60f1fb3343",
   "RevisionLauncher": "3360b0e04d112b9a757e20c24160f825f334ebb0"
 }
