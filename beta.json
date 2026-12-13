@@ -1,11 +1,11 @@
 {
   "CanalId": "beta",
-  "Novedades": "Grua laboral 2.0, encargos interurbanos, recogida de vehiculos, nuevas rutas y remuneracion variable",
+  "Novedades": "Sistema laboral interactivo 2.0, contratacion con GPS automatico, lavadero, taller, configuracion grafica y diagnostico de rendimiento",
   "Juego": {
-    "Version": "0.3.0.12",
-    "Asset": 875614188,
-    "Sha256": "6798ac2f894597a5219555fc0f78c5d4170ed2bbb9c7dc9cee950d2e3b17817e",
-    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.12/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
+    "Version": "0.3.0.13",
+    "Asset": 876281215,
+    "Sha256": "94c1b162fe9b67c0e3b8dd46e6ded167917e26df23e265a510edf01e99d64abc",
+    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.13/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
   },
   "Launcher": {
     "Version": "0.3.2",
@@ -14,6 +14,6 @@
     "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.1/AutoEmpireLauncher-BETA-0.3.2-win-x64.zip"
   },
   "Base": null,
-  "Revision": "ea1b0c7a8d7e66547d4191a43fc9bf60f1fb3343",
+  "Revision": "a54aa86fad2969e6d309fea711b7012f52b5f7d4",
   "RevisionLauncher": "3360b0e04d112b9a757e20c24160f825f334ebb0"
 }
