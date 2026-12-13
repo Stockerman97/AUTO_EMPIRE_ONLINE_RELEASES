@@ -1,11 +1,11 @@
 {
   "CanalId": "beta",
-  "Novedades": "Sistema laboral interactivo 2.0, contratacion con GPS automatico, lavadero, taller, configuracion grafica y diagnostico de rendimiento",
+  "Novedades": "Camaras e interiores 2.0, primera y tercera persona, instrumental funcional y configuracion personalizada",
   "Juego": {
-    "Version": "0.3.0.13",
-    "Asset": 876281215,
-    "Sha256": "94c1b162fe9b67c0e3b8dd46e6ded167917e26df23e265a510edf01e99d64abc",
-    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.13/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
+    "Version": "0.3.0.14",
+    "Asset": 876361062,
+    "Sha256": "fba856092536115e003c672f1837afc11ff3f2a8e46622b52228a93f840b5767",
+    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.14/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
   },
   "Launcher": {
     "Version": "0.3.2",
@@ -14,6 +14,6 @@
     "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.1/AutoEmpireLauncher-BETA-0.3.2-win-x64.zip"
   },
   "Base": null,
-  "Revision": "a54aa86fad2969e6d309fea711b7012f52b5f7d4",
+  "Revision": "03edec1951d9b9d9f6c4ce0a955558de4d190a14",
   "RevisionLauncher": "3360b0e04d112b9a757e20c24160f825f334ebb0"
 }
