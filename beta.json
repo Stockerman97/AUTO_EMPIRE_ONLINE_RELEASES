@@ -1,11 +1,11 @@
 {
   "CanalId": "beta",
-  "Novedades": "Empleos comerciales 2.0, repositor, cajero, mozo, instrucciones laborales, vehiculos variados y traslado de cortesia",
+  "Novedades": "Infraestructura vial 2.3, calles ampliadas, autovias, trafico inteligente, señalizacion y mejoras laborales",
   "Juego": {
-    "Version": "0.3.0.17",
-    "Asset": 880498589,
-    "Sha256": "bbc52e046768400bb84f47b09a8d5cb4baf698772e66fb207893f84e23f0d02a",
-    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.17/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
+    "Version": "0.3.0.18",
+    "Asset": 880686459,
+    "Sha256": "3308318fe017c36bd1c50f733abecf96144a62b2f9f5bebf34d12a17ec030e5f",
+    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.18/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
   },
   "Launcher": {
     "Version": "0.3.2",
@@ -14,6 +14,6 @@
     "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.1/AutoEmpireLauncher-BETA-0.3.2-win-x64.zip"
   },
   "Base": null,
-  "Revision": "5bab6ac2f052e3018040360abe21c798c4b514ef",
+  "Revision": "0e939bd18e071e56bc99fcc93e280a7a142f9c70",
   "RevisionLauncher": "3360b0e04d112b9a757e20c24160f825f334ebb0"
 }
