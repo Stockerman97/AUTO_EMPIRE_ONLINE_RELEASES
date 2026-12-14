@@ -1,11 +1,11 @@
 {
   "CanalId": "beta",
-  "Novedades": "Vendedor de concesionaria 2.0, perfiles de clientes, catalogo comercial, negociacion, contratos y entrega de vehiculos",
+  "Novedades": "Sistema comercial 2.0, concesionarias propias, stock real, financiacion y mejoras laborales y graficas",
   "Juego": {
-    "Version": "0.3.0.15",
-    "Asset": 877175063,
-    "Sha256": "52533c1ead6b889e346e4264859ae886a1d4d14494adfa275d31374079af8318",
-    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.15/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
+    "Version": "0.3.0.16",
+    "Asset": 877406250,
+    "Sha256": "eed87d269a0648017bafb27f61a626c0e5c40461e189a4484e8dfeb7db2825ec",
+    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.16/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
   },
   "Launcher": {
     "Version": "0.3.2",
@@ -14,6 +14,6 @@
     "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.1/AutoEmpireLauncher-BETA-0.3.2-win-x64.zip"
   },
   "Base": null,
-  "Revision": "41f426ac8839f06bcb5a15c113b90b69314e3def",
+  "Revision": "d20c9aab8ccb4d72370d9df42c9c00e16d3d8338",
   "RevisionLauncher": "3360b0e04d112b9a757e20c24160f825f334ebb0"
 }
