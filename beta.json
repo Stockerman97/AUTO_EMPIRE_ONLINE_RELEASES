@@ -1,11 +1,11 @@
 {
   "CanalId": "beta",
-  "Novedades": "Infraestructura vial 2.3, calles ampliadas, autovias, trafico inteligente, señalizacion y mejoras laborales",
+  "Novedades": "Expansion urbana 3.0 y correccion integral de validaciones inmobiliarias",
   "Juego": {
-    "Version": "0.3.0.18",
-    "Asset": 880686459,
-    "Sha256": "3308318fe017c36bd1c50f733abecf96144a62b2f9f5bebf34d12a17ec030e5f",
-    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.18/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
+    "Version": "0.3.0.19",
+    "Asset": 880988079,
+    "Sha256": "6a596ce2bf089df335acba89651c673252b5c41229a0174f986f48e4ad1b6f67",
+    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.19/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
   },
   "Launcher": {
     "Version": "0.3.2",
@@ -14,6 +14,6 @@
     "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.1/AutoEmpireLauncher-BETA-0.3.2-win-x64.zip"
   },
   "Base": null,
-  "Revision": "0e939bd18e071e56bc99fcc93e280a7a142f9c70",
+  "Revision": "0935c91119417ff1807738c2eafd014a21c674f1",
   "RevisionLauncher": "3360b0e04d112b9a757e20c24160f825f334ebb0"
 }
