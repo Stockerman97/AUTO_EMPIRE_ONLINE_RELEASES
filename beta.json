@@ -1,11 +1,11 @@
 {
   "CanalId": "beta",
-  "Novedades": "Sistema comercial 2.0, concesionarias propias, stock real, financiacion y mejoras laborales y graficas",
+  "Novedades": "Empleos comerciales 2.0, repositor, cajero, mozo, instrucciones laborales, vehiculos variados y traslado de cortesia",
   "Juego": {
-    "Version": "0.3.0.16",
-    "Asset": 877406250,
-    "Sha256": "eed87d269a0648017bafb27f61a626c0e5c40461e189a4484e8dfeb7db2825ec",
-    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.16/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
+    "Version": "0.3.0.17",
+    "Asset": 880498589,
+    "Sha256": "bbc52e046768400bb84f47b09a8d5cb4baf698772e66fb207893f84e23f0d02a",
+    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.17/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
   },
   "Launcher": {
     "Version": "0.3.2",
@@ -14,6 +14,6 @@
     "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.1/AutoEmpireLauncher-BETA-0.3.2-win-x64.zip"
   },
   "Base": null,
-  "Revision": "d20c9aab8ccb4d72370d9df42c9c00e16d3d8338",
+  "Revision": "5bab6ac2f052e3018040360abe21c798c4b514ef",
   "RevisionLauncher": "3360b0e04d112b9a757e20c24160f825f334ebb0"
 }
