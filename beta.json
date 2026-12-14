@@ -1,11 +1,11 @@
 {
   "CanalId": "beta",
-  "Novedades": "Nuevas concesionarias, pavimento regional, rendimiento vehicular y turbo de tres etapas",
+  "Novedades": "Reurbanizacion de las tres ciudades, nuevas veredas, cordones y reorganizacion de costaneras",
   "Juego": {
-    "Version": "0.3.0.21",
-    "Asset": 882268847,
-    "Sha256": "8c4f03e96cab2f886744a8a385fd1617b46ff5219b1a849b59d34c2d432f138f",
-    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.21/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
+    "Version": "0.3.0.22",
+    "Asset": 882347304,
+    "Sha256": "f8e4dbfb0af87b23e2421e0c7f6b6f97341fb27f22312fb8232e720aa097b999",
+    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.22/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
   },
   "Launcher": {
     "Version": "0.3.2",
@@ -14,6 +14,6 @@
     "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.1/AutoEmpireLauncher-BETA-0.3.2-win-x64.zip"
   },
   "Base": null,
-  "Revision": "d045115d5645c1a96ffc2b58633b1a4fba79567b",
+  "Revision": "5fa4d90e924584e30e2847eba0e5c65313547293",
   "RevisionLauncher": "3360b0e04d112b9a757e20c24160f825f334ebb0"
 }
