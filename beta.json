@@ -1,11 +1,11 @@
 {
   "CanalId": "beta",
-  "Novedades": "Expansion urbana 3.0 y correccion integral de validaciones inmobiliarias",
+  "Novedades": "Urbanismo 3.1, expansion territorial, plazas, veredas y correcciones",
   "Juego": {
-    "Version": "0.3.0.19",
-    "Asset": 880988079,
-    "Sha256": "6a596ce2bf089df335acba89651c673252b5c41229a0174f986f48e4ad1b6f67",
-    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.19/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
+    "Version": "0.3.0.20",
+    "Asset": 881213225,
+    "Sha256": "a13fe63945854af8adc501004ea923c266351087d396eda1d271a2bc1774772b",
+    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.20/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
   },
   "Launcher": {
     "Version": "0.3.2",
@@ -14,6 +14,6 @@
     "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.1/AutoEmpireLauncher-BETA-0.3.2-win-x64.zip"
   },
   "Base": null,
-  "Revision": "0935c91119417ff1807738c2eafd014a21c674f1",
+  "Revision": "f31aa2a253cc76266e244b81327a20273c5df319",
   "RevisionLauncher": "3360b0e04d112b9a757e20c24160f825f334ebb0"
 }
