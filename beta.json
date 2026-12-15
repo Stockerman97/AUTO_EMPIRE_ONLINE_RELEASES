@@ -1,11 +1,11 @@
 {
   "CanalId": "beta",
-  "Novedades": "Correccion de accesos a la expansion sur y restauracion de consola privada",
+  "Novedades": "Correccion GPS de concesionarias, carteles flotantes, carga y recorridos de gruas NPC",
   "Juego": {
-    "Version": "0.3.0.24",
-    "Asset": 882417771,
-    "Sha256": "b78e443e844a96bf4472b9e0105f0d8704adc040e05e9d4aac639cce3c4b45ec",
-    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.24/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
+    "Version": "0.3.0.26",
+    "Asset": 882537954,
+    "Sha256": "222c4893f87abfe3f833f1ca3fc7641b790e161e8b9cdd4ed6c631ff67ca63df",
+    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.26/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
   },
   "Launcher": {
     "Version": "0.3.2",
@@ -14,6 +14,6 @@
     "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.1/AutoEmpireLauncher-BETA-0.3.2-win-x64.zip"
   },
   "Base": null,
-  "Revision": "fe9b7af34673ceff48e4b74842b13b5985c1648b",
+  "Revision": "878b97cc583b55a183bc4bc77b86e6898e8b07a7",
   "RevisionLauncher": "3360b0e04d112b9a757e20c24160f825f334ebb0"
 }
