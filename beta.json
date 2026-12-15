@@ -1,11 +1,11 @@
 {
   "CanalId": "beta",
-  "Novedades": "Desarrollo inmobiliario integral, empresas construibles, traslado de gruas y correccion de clientes NPC",
+  "Novedades": "Desarrollo inmobiliario integral, patrimonio, comercializacion de terrenos unificados, empresas y traslado de gruas",
   "Juego": {
-    "Version": "0.3.0.29",
-    "Asset": 882807907,
-    "Sha256": "2f2c3ffaeb0c067e39895f1b1f18ac902d84fb781ffab87c9647c6bacd1718df",
-    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.29/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
+    "Version": "0.3.0.30",
+    "Asset": 882842859,
+    "Sha256": "51fe9fe33b08d22d008418e2553fdf976effe5043afe56372b7cdbc813160a76",
+    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.30/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
   },
   "Launcher": {
     "Version": "0.3.2",
@@ -14,6 +14,6 @@
     "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.1/AutoEmpireLauncher-BETA-0.3.2-win-x64.zip"
   },
   "Base": null,
-  "Revision": "e36b82f75a00017321473e2f86a1ea6582473110",
+  "Revision": "9e36902a90111b48aca3faf22c661b9e9dbdff46",
   "RevisionLauncher": "3360b0e04d112b9a757e20c24160f825f334ebb0"
 }
