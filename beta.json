@@ -1,11 +1,11 @@
 {
   "CanalId": "beta",
-  "Novedades": "Concesionarias propias modernas, cuatro niveles de ampliacion, hasta ocho plazas de exhibicion y rediseno de escaleras residenciales",
+  "Novedades": "Centro de administracion empresarial, empleados autonomos, contratos permanentes, revision salarial, logistica de gruas y correcciones de circulacion urbana y residencial",
   "Juego": {
-    "Version": "0.3.0.33",
-    "Asset": 885955406,
-    "Sha256": "42630018bd727417bbe8c6134d2b239e0c2e4b38c7cfd9a60612ef9a0d0d0160",
-    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.33/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
+    "Version": "0.3.0.34",
+    "Asset": 886132238,
+    "Sha256": "92d48d37e4bd607225290925bbc731f28f68fc5730a29dc134fa10618ff485ac",
+    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.34/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
   },
   "Launcher": {
     "Version": "0.3.2",
@@ -14,6 +14,6 @@
     "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.1/AutoEmpireLauncher-BETA-0.3.2-win-x64.zip"
   },
   "Base": null,
-  "Revision": "ced2476e95d7900712a97c4f4e972efeb09ba022",
+  "Revision": "8d728eef1941d8cb349dbc915f908241d53a254b",
   "RevisionLauncher": "3360b0e04d112b9a757e20c24160f825f334ebb0"
 }
