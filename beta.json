@@ -1,11 +1,11 @@
 {
   "CanalId": "beta",
-  "Novedades": "Correccion GPS de concesionarias, carteles flotantes, carga y recorridos de gruas NPC",
+  "Novedades": "Viviendas ampliables, construccion de cinco plantas, decoraciones personalizables y correccion de cocheras",
   "Juego": {
-    "Version": "0.3.0.26",
-    "Asset": 882537954,
-    "Sha256": "222c4893f87abfe3f833f1ca3fc7641b790e161e8b9cdd4ed6c631ff67ca63df",
-    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.26/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
+    "Version": "0.3.0.27",
+    "Asset": 882660780,
+    "Sha256": "dc6d5d7b51ba2aaa361efec30b9c7122dbf25c068b0a39765a9a1022428b1410",
+    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.27/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
   },
   "Launcher": {
     "Version": "0.3.2",
@@ -14,6 +14,6 @@
     "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.1/AutoEmpireLauncher-BETA-0.3.2-win-x64.zip"
   },
   "Base": null,
-  "Revision": "878b97cc583b55a183bc4bc77b86e6898e8b07a7",
+  "Revision": "27f4b90dcb032c6cace93c925b69a0f27fe88aaa",
   "RevisionLauncher": "3360b0e04d112b9a757e20c24160f825f334ebb0"
 }
