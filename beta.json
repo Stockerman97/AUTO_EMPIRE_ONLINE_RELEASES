@@ -1,11 +1,11 @@
 {
   "CanalId": "beta",
-  "Novedades": "Desarrollo inmobiliario integral, patrimonio, comercializacion de terrenos unificados, empresas y traslado de gruas",
+  "Novedades": "Mayor densidad y diversidad de transito urbano, autos, motos, bicicletas y camiones",
   "Juego": {
-    "Version": "0.3.0.30",
-    "Asset": 882842859,
-    "Sha256": "51fe9fe33b08d22d008418e2553fdf976effe5043afe56372b7cdbc813160a76",
-    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.30/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
+    "Version": "0.3.0.31",
+    "Asset": 882883220,
+    "Sha256": "715c30180bca1597b45ec3247f11e898634db83651b27b334ad7b05196ce9a97",
+    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.31/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
   },
   "Launcher": {
     "Version": "0.3.2",
@@ -14,6 +14,6 @@
     "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.1/AutoEmpireLauncher-BETA-0.3.2-win-x64.zip"
   },
   "Base": null,
-  "Revision": "9e36902a90111b48aca3faf22c661b9e9dbdff46",
+  "Revision": "8068c9f33af8cf96e34cc6e3a68c90c99c55b30e",
   "RevisionLauncher": "3360b0e04d112b9a757e20c24160f825f334ebb0"
 }
