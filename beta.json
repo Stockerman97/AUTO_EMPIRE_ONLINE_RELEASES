@@ -1,11 +1,11 @@
 {
   "CanalId": "beta",
-  "Novedades": "Viviendas ampliables, construccion de cinco plantas, decoraciones personalizables y correccion de cocheras",
+  "Novedades": "Comercios construibles, empleados, compra definitiva de concesionarias, editor visual de decoracion y puertas funcionales",
   "Juego": {
-    "Version": "0.3.0.27",
-    "Asset": 882660780,
-    "Sha256": "dc6d5d7b51ba2aaa361efec30b9c7122dbf25c068b0a39765a9a1022428b1410",
-    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.27/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
+    "Version": "0.3.0.28",
+    "Asset": 882687411,
+    "Sha256": "57e32d60f0da8b28e860c96322d2d4beda18ad51852113ad78eb0d6d771c3109",
+    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.28/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
   },
   "Launcher": {
     "Version": "0.3.2",
@@ -14,6 +14,6 @@
     "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.1/AutoEmpireLauncher-BETA-0.3.2-win-x64.zip"
   },
   "Base": null,
-  "Revision": "27f4b90dcb032c6cace93c925b69a0f27fe88aaa",
+  "Revision": "5b5fa6926eb894c7466a8319b55c3559a9f11908",
   "RevisionLauncher": "3360b0e04d112b9a757e20c24160f825f334ebb0"
 }
