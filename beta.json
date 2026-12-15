@@ -1,11 +1,11 @@
 {
   "CanalId": "beta",
-  "Novedades": "PC domestica, administracion empresarial remota, remolque particular, seis plazas de exhibicion y depositos empresariales de veinte unidades",
+  "Novedades": "Correccion de oficinas interiores, establecimientos accesibles e interaccion con computadoras mediante E",
   "Juego": {
-    "Version": "0.3.0.35",
-    "Asset": 887412920,
-    "Sha256": "eb6cf08951aff789a8fa4e678de2c44be2564fc53ea07868ff0a30072f7c07fc",
-    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.35/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
+    "Version": "0.3.0.36",
+    "Asset": 887668938,
+    "Sha256": "337bf241b1e30f794571eed45dd5ba683d64c3f4489033c8e95f5d7fa34d7f91",
+    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.36/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
   },
   "Launcher": {
     "Version": "0.3.2",
@@ -14,6 +14,6 @@
     "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.1/AutoEmpireLauncher-BETA-0.3.2-win-x64.zip"
   },
   "Base": null,
-  "Revision": "29f3be96a29e49c881870430f5dd2d7cd6245b2a",
+  "Revision": "3890bc4e6b08afa02bc5e9b9813f02c553a26e51",
   "RevisionLauncher": "3360b0e04d112b9a757e20c24160f825f334ebb0"
 }
