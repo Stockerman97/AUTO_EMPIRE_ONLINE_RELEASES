@@ -1,11 +1,11 @@
 {
   "CanalId": "beta",
-  "Novedades": "Comercios construibles, empleados, compra definitiva de concesionarias, editor visual de decoracion y puertas funcionales",
+  "Novedades": "Desarrollo inmobiliario integral, empresas construibles, traslado de gruas y correccion de clientes NPC",
   "Juego": {
-    "Version": "0.3.0.28",
-    "Asset": 882687411,
-    "Sha256": "57e32d60f0da8b28e860c96322d2d4beda18ad51852113ad78eb0d6d771c3109",
-    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.28/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
+    "Version": "0.3.0.29",
+    "Asset": 882807907,
+    "Sha256": "2f2c3ffaeb0c067e39895f1b1f18ac902d84fb781ffab87c9647c6bacd1718df",
+    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.29/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
   },
   "Launcher": {
     "Version": "0.3.2",
@@ -14,6 +14,6 @@
     "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.1/AutoEmpireLauncher-BETA-0.3.2-win-x64.zip"
   },
   "Base": null,
-  "Revision": "5b5fa6926eb894c7466a8319b55c3559a9f11908",
+  "Revision": "e36b82f75a00017321473e2f86a1ea6582473110",
   "RevisionLauncher": "3360b0e04d112b9a757e20c24160f825f334ebb0"
 }
