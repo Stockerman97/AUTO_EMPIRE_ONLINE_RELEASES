@@ -1,11 +1,11 @@
 {
   "CanalId": "beta",
-  "Novedades": "Optimizacion de FPS, garajes cerrados ampliados, escaleras funcionales, decoracion en primera persona y mejoras de concesionarias",
+  "Novedades": "Concesionarias propias modernas, cuatro niveles de ampliacion, hasta ocho plazas de exhibicion y rediseno de escaleras residenciales",
   "Juego": {
-    "Version": "0.3.0.32",
-    "Asset": 885334808,
-    "Sha256": "25eb45881057b483a536609817615be21eb48a36ef3ccf7b6f8b8b50074f2dcf",
-    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.32/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
+    "Version": "0.3.0.33",
+    "Asset": 885955406,
+    "Sha256": "42630018bd727417bbe8c6134d2b239e0c2e4b38c7cfd9a60612ef9a0d0d0160",
+    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.33/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
   },
   "Launcher": {
     "Version": "0.3.2",
@@ -14,6 +14,6 @@
     "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.1/AutoEmpireLauncher-BETA-0.3.2-win-x64.zip"
   },
   "Base": null,
-  "Revision": "fd5869958f9228a3cc3ece2cb307c58db3f72565",
+  "Revision": "ced2476e95d7900712a97c4f4e972efeb09ba022",
   "RevisionLauncher": "3360b0e04d112b9a757e20c24160f825f334ebb0"
 }
