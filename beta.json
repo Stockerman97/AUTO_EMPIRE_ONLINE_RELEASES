@@ -1,11 +1,11 @@
 {
   "CanalId": "beta",
-  "Novedades": "Correccion de oficinas interiores, establecimientos accesibles e interaccion con computadoras mediante E",
+  "Novedades": "Optimizacion de FPS, poblacion dinamica de NPC, limites por sector, transito virtual y rendimiento adaptativo",
   "Juego": {
-    "Version": "0.3.0.36",
-    "Asset": 887668938,
-    "Sha256": "337bf241b1e30f794571eed45dd5ba683d64c3f4489033c8e95f5d7fa34d7f91",
-    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.36/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
+    "Version": "0.3.0.37",
+    "Asset": 887768719,
+    "Sha256": "df18136493161d8a0f6df0e66bce595c85a14bc4095c24fdfad3f2b3cf1bb7e8",
+    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.37/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
   },
   "Launcher": {
     "Version": "0.3.2",
@@ -14,6 +14,6 @@
     "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.1/AutoEmpireLauncher-BETA-0.3.2-win-x64.zip"
   },
   "Base": null,
-  "Revision": "3890bc4e6b08afa02bc5e9b9813f02c553a26e51",
+  "Revision": "1e55971d8db2c44c92f96c604fccda0be7740d6b",
   "RevisionLauncher": "3360b0e04d112b9a757e20c24160f825f334ebb0"
 }
