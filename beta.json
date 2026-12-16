@@ -1,11 +1,11 @@
 {
   "CanalId": "beta",
-  "Novedades": "Optimizacion de FPS, poblacion dinamica de NPC, limites por sector, transito virtual y rendimiento adaptativo",
+  "Novedades": "Rediseno visual de AUTO EMPIRE OS y telefono, tarjetas, iconos, navegacion por categorias y optimizacion dinamica de NPC y FPS",
   "Juego": {
-    "Version": "0.3.0.37",
-    "Asset": 887768719,
-    "Sha256": "df18136493161d8a0f6df0e66bce595c85a14bc4095c24fdfad3f2b3cf1bb7e8",
-    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.37/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
+    "Version": "0.3.0.38",
+    "Asset": 887827683,
+    "Sha256": "5fb4801b088b2e2049d8fbc9d490a9e8a4637ae48385e6314ae25bb1bcdcddbc",
+    "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.38/AUTO_EMPIRE_ONLINE-0.3.0-beta-win-x64.zip"
   },
   "Launcher": {
     "Version": "0.3.2",
@@ -14,6 +14,6 @@
     "Url": "https://github.com/Stockerman97/AUTO_EMPIRE_ONLINE_RELEASES/releases/download/beta-0.3.0.1/AutoEmpireLauncher-BETA-0.3.2-win-x64.zip"
   },
   "Base": null,
-  "Revision": "1e55971d8db2c44c92f96c604fccda0be7740d6b",
+  "Revision": "ddd1ca4ded6817c4293f940f38c2143dc4207f83",
   "RevisionLauncher": "3360b0e04d112b9a757e20c24160f825f334ebb0"
 }
